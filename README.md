@@ -12,7 +12,7 @@ Install via *[The Haskell Tool Stack](https://docs.haskellstack.org/en/stable/in
 stack Lens.hs
 ```
 results:
-```shell
+```haskell
 Hspec.Lens Expectations
   (<|) :: Cons s s a a => a -> s -> s -- https://hackage.haskell.org/package/lens/docs/Control-Lens-Operators.html#v:-60--124- [✔]
   (|>) :: Snoc s s a a => s -> a -> s -- https://hackage.haskell.org/package/lens/docs/Control-Lens-Operators.html#v:-124--62- [✔]
